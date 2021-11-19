@@ -1,6 +1,6 @@
 
 
-[피그마에서 직접 확인하기](https://www.figma.com/file/cA2N65UgJBBhmzF4h0Qw6P/Progressive-Overhead-UIDesign?node-id=0%3A1)
+<a target="_blank" href="https://www.figma.com/file/cA2N65UgJBBhmzF4h0Qw6P/Progressive-Overhead-UIDesign?node-id=0%3A1">피그마에서 직접 확인하기</a>
 ### 1) 랜딩 페이지 및 로그인, 회원가입 페이지  
 
 ***
