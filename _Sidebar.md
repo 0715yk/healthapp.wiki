@@ -4,7 +4,7 @@
   - Requirements
   - DB schema
   - Prototype
-  - Wireframe
+  - [WireFrame](https://github.com/0715yk/healthapp/wiki/WireFrame)
   - UI Design
   - Final App View
   - API
