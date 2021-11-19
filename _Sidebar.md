@@ -1,7 +1,7 @@
-[Requirements](https://github.com/0715yk/healthapp/wiki/Requirements)- 홈
+- 홈
 
 - 기획
-  - Requirements
+  - [Requirements](https://github.com/0715yk/healthapp/wiki/Requirements)
   - DB schema
   - [WireFrame](https://github.com/0715yk/healthapp/wiki/WireFrame)
   - API
