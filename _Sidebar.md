@@ -1,6 +1,6 @@
 - 홈
 - 기획
-* Requirements
+> Requirements
 * DB schema
 * Prototype
 * Wireframe
