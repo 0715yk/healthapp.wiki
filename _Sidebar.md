@@ -8,4 +8,4 @@
   - UI Design
   - Final App View
   - API
-  - Flow Chart
+  - [Flow Chart](https://github.com/0715yk/healthapp/wiki/Flow-Chart)
