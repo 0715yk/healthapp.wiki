@@ -1,7 +1,7 @@
 ---
 
 # **🏆 Progressive Overload(점진적 과부하) 🏆**
-![image](https://github.com/codestates/zootopia_client/assets/68838884/7ceb2852-05fe-405a-9172-2a08298cd346)
+![Group 4](https://github.com/0715yk/healthapp/assets/68838884/e7e2c911-629b-4fb5-8881-f0f3f57a2084)
 ### **매일 성장하는 나의 운동 퍼포먼스를 기록해봐요**
 
 점진적 과부하에서는
@@ -11,7 +11,6 @@
 3. **특정 날짜에 내가 했던 운동 기록을 확인할 수 있습니다**
 
 **혼자만의 싸움이지만 매일 성장하는 나를 기록하면서 운동해보세요!**
-
 
 ---
 
